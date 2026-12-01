@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="0.55" stop-color="#FDE8F0"/>
+      <stop offset="1" stop-color="#FFF4E6"/>
+    </linearGradient>
+    <linearGradient id="mtn-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFD4EE"/>
+      <stop offset="1" stop-color="#9FBDDD"/>
+    </linearGradient>
+    <linearGradient id="mtn-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FA8D6"/>
+      <stop offset="1" stop-color="#5E8CC0"/>
+    </linearGradient>
+    <linearGradient id="mtn-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3E6FA0"/>
+      <stop offset="1" stop-color="#1E4F7E"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E4F7E"/>
+      <stop offset="1" stop-color="#0A2A5E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5B800" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#F5B800" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#F5B800" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1440" height="900" fill="url(#sky)"/>
+
+  <!-- sun glow -->
+  <circle cx="980" cy="240" r="220" fill="url(#sun)"/>
+  <circle cx="980" cy="240" r="60" fill="#F5B800" opacity="0.85"/>
+
+  <!-- far mountains -->
+  <path d="M0,560 L120,470 L240,520 L360,440 L500,500 L640,430 L780,490 L920,420 L1080,480 L1220,430 L1360,500 L1440,460 L1440,900 L0,900 Z" fill="url(#mtn-far)" opacity="0.7"/>
+
+  <!-- mid mountains -->
+  <path d="M0,640 L100,560 L220,610 L340,520 L460,590 L600,510 L740,580 L880,500 L1020,570 L1160,510 L1300,580 L1440,540 L1440,900 L0,900 Z" fill="url(#mtn-mid)" opacity="0.85"/>
+
+  <!-- water -->
+  <rect x="0" y="700" width="1440" height="200" fill="url(#water)"/>
+
+  <!-- Pagoda (right side) -->
+  <g transform="translate(1050, 360)">
+    <!-- base -->
+    <rect x="40" y="300" width="120" height="40" fill="#7A1F1F"/>
+    <!-- tier 1 (bottom) -->
+    <polygon points="20,300 180,300 200,280 0,280" fill="#8B1F1F"/>
+    <rect x="30" y="240" width="140" height="40" fill="#A02020"/>
+    <!-- tier 2 -->
+    <polygon points="40,240 160,240 175,225 25,225" fill="#8B1F1F"/>
+    <rect x="50" y="185" width="100" height="40" fill="#A02020"/>
+    <!-- tier 3 -->
+    <polygon points="55,185 145,185 158,170 42,170" fill="#8B1F1F"/>
+    <rect x="62" y="130" width="76" height="40" fill="#A02020"/>
+    <!-- tier 4 (top) -->
+    <polygon points="70,130 130,130 140,118 60,118" fill="#8B1F1F"/>
+    <rect x="76" y="80" width="48" height="38" fill="#A02020"/>
+    <!-- roof -->
+    <polygon points="76,80 124,80 100,40 100,40" fill="#5A1010"/>
+    <polygon points="100,40 100,40 100,20" fill="#5A1010"/>
+    <rect x="96" y="10" width="8" height="40" fill="#D90000"/>
+    <circle cx="100" cy="8" r="6" fill="#F5B800"/>
+    <!-- windows -->
+    <rect x="92" y="148" width="16" height="20" fill="#F5B800" opacity="0.85"/>
+    <rect x="92" y="200" width="16" height="20" fill="#F5B800" opacity="0.85"/>
+    <rect x="92" y="258" width="16" height="22" fill="#F5B800" opacity="0.85"/>
+    <!-- pillars -->
+    <rect x="36" y="280" width="4" height="20" fill="#5A1010"/>
+    <rect x="160" y="280" width="4" height="20" fill="#5A1010"/>
+  </g>
+
+  <!-- near mountains -->
+  <path d="M0,720 L160,620 L320,680 L500,600 L680,660 L860,610 L1040,670 L1240,620 L1440,680 L1440,900 L0,900 Z" fill="url(#mtn-near)"/>
+
+  <!-- water reflections -->
+  <g opacity="0.25" fill="#FFFFFF">
+    <rect x="0" y="740" width="1440" height="2"/>
+    <rect x="0" y="760" width="1440" height="1"/>
+    <rect x="0" y="780" width="1440" height="1"/>
+    <rect x="0" y="810" width="1440" height="1"/>
+  </g>
+
+  <!-- Cherry blossoms -->
+  <g fill="#F8BBD0" opacity="0.9">
+    <!-- branch right -->
+    <path d="M1380,0 Q1340,60 1320,140 Q1300,220 1280,300" stroke="#5A3A2A" stroke-width="3" fill="none"/>
+    <circle cx="1330" cy="50" r="6"/>
+    <circle cx="1310" cy="90" r="5"/>
+    <circle cx="1350" cy="120" r="6"/>
+    <circle cx="1290" cy="160" r="5"/>
+    <circle cx="1330" cy="200" r="6"/>
+    <circle cx="1270" cy="240" r="5"/>
+    <circle cx="1310" cy="280" r="6"/>
+  </g>
+  <g fill="#F48FB1" opacity="0.8">
+    <circle cx="120" cy="120" r="5"/>
+    <circle cx="90" cy="170" r="4"/>
+    <circle cx="160" cy="200" r="5"/>
+    <circle cx="60" cy="250" r="4"/>
+    <circle cx="200" cy="280" r="5"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#F5B800" opacity="0.6">
+    <circle cx="400" cy="200" r="2"/>
+    <circle cx="700" cy="150" r="2.5"/>
+    <circle cx="200" cy="350" r="2"/>
+    <circle cx="1150" cy="500" r="2"/>
+    <circle cx="550" cy="500" r="2"/>
+  </g>
+
+  <!-- Vertical chinese calligraphy stamp -->
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="56" height="180" fill="#D90000" rx="4"/>
+    <text x="28" y="50" font-family="'Noto Sans SC', sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle">中</text>
+    <text x="28" y="98" font-family="'Noto Sans SC', sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle">文</text>
+    <text x="28" y="146" font-family="'Noto Sans SC', sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle">学</text>
+  </g>
+</svg>

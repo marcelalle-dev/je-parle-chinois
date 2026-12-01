@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0F0"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <circle cx="100" cy="200" r="80" fill="#0754B8" opacity="0.15"/>
+  <!-- shoulders -->
+  <path d="M40,200 Q40,150 100,150 Q160,150 160,200 Z" fill="#0754B8"/>
+  <!-- neck -->
+  <rect x="88" y="120" width="24" height="30" fill="#F1C27D"/>
+  <!-- head -->
+  <circle cx="100" cy="100" r="40" fill="#F1C27D"/>
+  <!-- hair -->
+  <path d="M60,90 Q60,55 100,55 Q140,55 140,90 Q140,75 100,72 Q60,75 60,90 Z" fill="#1A1A1A"/>
+  <!-- eyes -->
+  <circle cx="86" cy="98" r="2.5" fill="#1A1A1A"/>
+  <circle cx="114" cy="98" r="2.5" fill="#1A1A1A"/>
+  <!-- smile -->
+  <path d="M88,112 Q100,122 112,112" stroke="#1A1A1A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- collar accent -->
+  <path d="M80,150 L100,165 L120,150 L120,170 L80,170 Z" fill="#FFFFFF" opacity="0.9"/>
+  <!-- badge -->
+  <circle cx="100" cy="185" r="10" fill="#D90000"/>
+  <text x="100" y="190" font-family="'Noto Sans SC', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">生</text>
+</svg>

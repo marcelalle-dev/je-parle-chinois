@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05408F"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.18)"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <rect width="640" height="360" fill="url(#dots)"/>
+  <text x="56" y="250" font-family="'Noto Sans SC', sans-serif" font-size="220" font-weight="700" fill="rgba(255,255,255,0.95)">数</text>
+  <text x="470" y="120" font-family="'Noto Sans SC', sans-serif" font-size="120" font-weight="700" fill="rgba(255,255,255,0.45)">字</text>
+  <rect x="56" y="296" width="6" height="28" rx="3" fill="#FFFFFF"/>
+  <text x="76" y="316" font-family="'Inter', sans-serif" font-size="20" font-weight="600" fill="#FFFFFF" letter-spacing="1">EXERCICES</text>
+  <circle cx="590" cy="44" r="20" fill="#D90000" opacity="0.9"/>
+  <text x="590" y="52" font-family="'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">中</text>
+</svg>

@@ -1,0 +1,6 @@
+:HL["/je-parle-chinois/_next/static/css/7f3ef732e82e9c2c.css","style"]
+:HL["/je-parle-chinois/_next/static/css/cf481431c8ef8b89.css","style"]
+:HL["/je-parle-chinois/_next/static/css/e0e0e82f67878260.css","style"]
+:HL["/je-parle-chinois/_next/static/css/7b42ad8c6bc13ff8.css","style"]
+:HL["/je-parle-chinois/_next/static/css/72c4d19064360593.css","style"]
+0:{"buildId":"KmxvxlkSAt5Vw428kEUBy","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
